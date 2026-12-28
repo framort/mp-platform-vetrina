@@ -4,7 +4,7 @@
 
 > Il codice è privato: queste immagini sono ricostruzioni con dati inventati.
 
-![MP-Platform](immagini/copertina.png)
+![MP-Platform](immagini/copertina.jpg)
 
 ## Cosa risolve
 
@@ -21,14 +21,20 @@ Sette moduli (spese, calendario, casa, pasti, assistente, sicurezza, amministraz
 </picture>
 </p>
 
-![Mockup: riepilogo delle spese](immagini/1-spese.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="immagini/1-spese-stretto.webp">
+  <img src="immagini/1-spese.webp" width="100%" alt="Mockup: le spese del mese per categoria, con gli ultimi movimenti">
+</picture>
 
 <p align="center">
-<img src="immagini/2-assistente.png" width="420" alt="Mockup: l’assistente mostra l’anteprima e chiede conferma">
-<img src="immagini/4-pasti.png" width="420" alt="Mockup: pasti della settimana e lista della spesa">
+<img src="immagini/2-assistente.webp" width="410" alt="Mockup: l’assistente mostra l’anteprima e chiede conferma">
+<img src="immagini/4-pasti.webp" width="410" alt="Mockup: pasti della settimana e lista della spesa">
 </p>
 
-![Mockup: calendario della settimana](immagini/3-calendario.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="immagini/3-calendario-stretto.webp">
+  <img src="immagini/3-calendario.webp" width="100%" alt="Mockup: il calendario di famiglia">
+</picture>
 
 ## Scelte tecniche, in parole semplici
 
